@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AI Cinema Archive</title>
+
+<style>
+  body {
+    margin: 0;
+    background: #0a0a0a;
+    color: #f0ebe3;
+    font-family: monospace;
+  }
+
+  header {
+    padding: 40px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+  }
+
+  h1 {
+    letter-spacing: 0.3em;
+    font-weight: normal;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding: 40px;
+  }
+
+  .card {
+    border: 1px solid #222;
+    padding: 20px;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    border-color: #c9a84c;
+    transform: scale(1.02);
+  }
+
+  .title {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #c9a84c;
+    letter-spacing: 0.2em;
+  }
+
+  a {
+    color: #f0ebe3;
+    text-decoration: none;
+  }
+
+  .meta {
+    font-size: 12px;
+    opacity: 0.6;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>AI CINEMA ARCHIVE</h1>
+  <div class="meta">stesso prompt — diverse intelligenze — output reali</div>
+</header>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="title">FILM 01</div>
+    <div class="meta">“fai un film”</div>
+    <br>
+    <a href="./film-01/">apri archivio →</a>
+  </div>
+
+  <div class="card">
+    <div class="title">FILM 02</div>
+    <div class="meta">in arrivo</div>
+  </div>
+
+  <div class="card">
+    <div class="title">FILM 03</div>
+    <div class="meta">in arrivo</div>
+  </div>
+
+</div>
+
+</body>
+</html>
